@@ -1,6 +1,5 @@
 # Seeing People Through Wi-Fi
 
-CSC 8000 final project, Villanova University. Saichandra Reddy Kesari.
 
 The notebook `wifi_csi_proj.ipynb` uses Wi-Fi channel state information (CSI) to detect presence, count 0–7 people and
 recognise seven activities of one person. It also tests how well these hold up in an unseen session or room. Two public
