@@ -66,12 +66,11 @@ The notebook creates `derived_data/` and writes two files there. It writes no ot
 | Section | Content |
 | --- | --- |
 | 0 Setup | Libraries, paths and settings (window length, overlap, label purity, bands, seed) |
-| 1 Data collection | Heading only; the sources are listed above |
+| 1 Data collection | |
 | 2 Data description | 2a movement CSVs, 2b counting binary logs decoded into a table, 2c recording overview |
 | 3 Data cleaning, windows and features | Cleaning, 50% overlapping windows (10 s counting, 100 packets movement), 406 / 308 features per window, the two training tables |
 | 4 Data analysis | 4a statistics by class and room, 4b distributions, 4c the Wi-Fi waves, 4d subcarrier heatmaps |
 | 5 Machine learning | 5a random forest under leak-free splits (unseen block, unseen session, unseen room), confusion matrices, accuracy per fold, learning curves; 5b k-means with elbow, PCA views and adjusted Rand index |
-| 6 Findings and limitations | Heading only; the findings are in the report |
 
 ## Derived data (`derived_data.zip`)
 
@@ -93,5 +92,3 @@ and Doppler features averaged over antenna pairs.
 | Presence | 1.00 | 1.00 | >0.99 |
 | Counting (0–7) | 0.79 | 0.79 | 0.33 |
 | Movement (7 activities) | 0.65 | 0.67 | 0.60 |
-
-k-means clusters agree with the room (ARI 0.51 counting, 0.24 movement) more than with the class (0.16 and 0.12).
