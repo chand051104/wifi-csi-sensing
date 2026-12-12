@@ -1,0 +1,12 @@
+# Raw datasets (download them as described in README.md)
+wifi_csi_har_dataset/
+crowd_counting_dataset/
+
+# Written by the notebook
+derived_data/
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

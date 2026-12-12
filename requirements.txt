@@ -1,0 +1,7 @@
+# Local run (VS Code, Python 3.14 .venv). The earlier Colab run used pandas 2.2.3, matplotlib 3.10.0, scikit-learn 1.6.1.
+numpy==2.4.6
+pandas==2.3.3
+matplotlib==3.10.7
+seaborn==0.13.2
+scikit-learn==1.7.2
+ipykernel
